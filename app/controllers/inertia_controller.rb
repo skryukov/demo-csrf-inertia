@@ -1,6 +1,8 @@
 # frozen_string_literal: true
 
 class InertiaController < ApplicationController
+  etag { request.inertia? }
+
   inertia_config default_render: true
   inertia_share auth: {
         user: -> { Current.user.as_json(only: %i[id name email verified created_at updated_at]) },
