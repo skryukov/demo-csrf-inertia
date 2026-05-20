@@ -62,7 +62,7 @@ group :test do
   gem "selenium-webdriver"
 end
 gem "rails_vite" # Vite integration [https://github.com/skryukov/rails_vite]
-gem "inertia_rails", "~> 3.19" # Inertia.js adapter [https://inertia-rails.dev]
+gem "inertia_rails", "~> 3.21" # Inertia.js adapter [https://inertia-rails.dev]
 gem "typelizer"
 gem "bcrypt"
 gem "authentication-zero"
